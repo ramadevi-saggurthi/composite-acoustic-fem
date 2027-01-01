@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the original Springer publication and this repository."
+title: "Acoustic Analysis of Composite Materials: FEM and Python Study"
+authors:
+  - family-names: Saggurthi
+    given-names: Ramadevi
+type: software

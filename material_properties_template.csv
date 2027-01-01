@@ -1,0 +1,4 @@
+material,density_kg_per_mm3,youngs_modulus_mpa,poissons_ratio,shear_modulus_mpa,notes,source,status
+Carbon fibre reinforced epoxy,1.7e-6,,,,Verify full elastic/orthotropic data from publication or reliable source,Springer DOI 10.1007/978-981-19-6945-4_77,PARTIAL
+Phenolic foam,1.199e-7,,,,Verify full elastic data from publication or reliable source,Springer DOI 10.1007/978-981-19-6945-4_77,PARTIAL
+E-glass fibre reinforced epoxy,1.904e-6,,,,Verify full elastic/orthotropic data from publication or reliable source,Springer DOI 10.1007/978-981-19-6945-4_77,PARTIAL

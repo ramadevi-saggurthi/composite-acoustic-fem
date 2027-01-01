@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local environments and editor files
+.vscode/
+.idea/
+
+# ANSYS generated files (keep selected exported results only)
+*.wbpj
+*.wbpz
+*.mechdb
+*.rst
+*.db
+*.emat
+*.esav
+*.full
+*.mntr
+*.out
+*.err
+*.lock
+
+# OS
+.DS_Store
+Thumbs.db
